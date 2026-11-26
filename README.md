@@ -20,5 +20,5 @@ chmod +x install.sh
 ./install.sh
 ```
 # License
-It's free and open! Licensed under the MIT License:
+It's free and open! Licensed under the GNU GPL-3 License, preserving the copyleft requirement from fooyin:
 [LICENSE](LICENSE)
