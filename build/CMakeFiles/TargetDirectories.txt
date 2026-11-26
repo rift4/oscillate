@@ -1,0 +1,5 @@
+/home/zei/Projects/oscillate/build/CMakeFiles/oscillate.dir
+/home/zei/Projects/oscillate/build/CMakeFiles/edit_cache.dir
+/home/zei/Projects/oscillate/build/CMakeFiles/rebuild_cache.dir
+/home/zei/Projects/oscillate/build/CMakeFiles/oscillate_autogen_timestamp_deps.dir
+/home/zei/Projects/oscillate/build/CMakeFiles/oscillate_autogen.dir

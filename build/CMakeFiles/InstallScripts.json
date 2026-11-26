@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/zei/Projects/oscillate/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
