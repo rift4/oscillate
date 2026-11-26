@@ -19,3 +19,6 @@ Enter the commands given below into the Terminal, and it'll be automatically ins
 chmod +x install.sh
 ./install.sh
 ```
+# License
+It's free and open! Licensed under the MIT License:
+[LICENSE](LICENSE)
