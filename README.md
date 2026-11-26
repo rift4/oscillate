@@ -6,3 +6,16 @@ Oscillate is a tiny application that takes the "Oscillator" visualizer code from
 - It looks cool
 - It is lightweight
 - That's all
+
+## Screenshot
+![Oscillate screenshot](screenshots/ss1.png)
+that is Plasma 6.8, not Mac
+
+# Install
+Installation is just 2 commands.
+Enter the commands given below into the Terminal, and it'll be automatically installed and available in your desktop application menu:
+
+```bash
+chmod +x install.sh
+./install.sh
+```
