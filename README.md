@@ -21,4 +21,4 @@ chmod +x install.sh
 ```
 # License
 It's free and open! Licensed under the MIT License:
-[LICENSE.md](LICENSE.md)
+[LICENSE](LICENSE)
